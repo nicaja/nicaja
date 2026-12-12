@@ -6,7 +6,7 @@
 
 Biomedical engineer and PhD fellow at Aalborg University, splitting time between intracranial electrophysiology and deep learning. Looking to move abroad next, so if you're working on basic neuroscience or mechanistic modelling of specific brain regions and have a postdoc opening (or just want to collaborate), feel free to [reach out](https://atchuthan.com/).
 
-Away from the desk: climbing, ceramics, hiking, [obscure movies](https://letterboxd.com/grumpypanda/), [reading](https://www.goodreads.com/user/show/118452068-nickolaj), and mindlessly walking around cities. Usually listening to [*Talk to Her*](https://www.youtube.com/watch?v=CsOLDl6ZSpQ) by The Marías.
+Away from the desk: climbing, hiking, [obscure movies](https://letterboxd.com/grumpypanda/), [reading](https://www.goodreads.com/user/show/118452068-nickolaj), and mindlessly walking around cities. Usually listening to [*Talk to Her*](https://www.youtube.com/watch?v=CsOLDl6ZSpQ) by The Marías.
 
 <br />
 
