@@ -1,44 +1,50 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-    <img alt="Nickolaj Ajay Atchuthan - Cortical Electrophysiology and Deep Learning" src="assets/banner-light.svg" width="100%">
-  </picture>
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg" />
+  <img alt="Nickolaj Ajay Atchuthan" src="./assets/banner-light.svg" width="100%" />
+</picture>
 
-I work across the full stack of experimental and computational neuroscience, from large-animal neurosurgery and multiregion intracranial recordings to deep neural decoding and interpretability. My PhD at Aalborg University's Center for Neuroplasticity and Pain investigates how cortical sensory, cognitive, and affective networks encode nociception and how machine learning models read and generalise those signals across animals.
+<br />
 
-### Focus
+Hi, I'm Nickolaj. I'm a biomedical engineer and PhD fellow based in Aalborg, Denmark, working at Aalborg University's [Center for Neuroplasticity and Pain (CNAP)](https://www.cnap.hst.aau.dk/).
+
+Most of my week is split between the lab and the terminal: recording multi-region intracranial brain activity in anaesthetised large-animal models on some days, and training deep learning models in PyTorch to decode and interpret those signals on others. Along the way I've also spent time as a visiting scholar in the Grill Lab at Duke University modelling nerve-fibre responses to electrical stimulation, and I teach neuroscience case courses at AAU.
 
 <table>
-  <tr>
-    <td width="33%" valign="top">
-      <strong>Intracranial Physiology</strong><br><br>
-      Experimental neurosurgery, graded nerve stimulation, and simultaneous micro-ECoG and depth recordings (S1, PFC, ACC) in anaesthetised pigs to study evoked and time-frequency dynamics.
-    </td>
-    <td width="33%" valign="top">
-      <strong>Neural Decoding &amp; Transfer</strong><br><br>
-      Single-trial decoding and cross-animal generalisation across linear baselines, CNNs, transformers, and pretrained EEG foundation models, from zero-shot transfer to low-label fine-tuning.
-    </td>
-    <td width="33%" valign="top">
-      <strong>Interpretability &amp; Routing</strong><br><br>
-      Perturbation faithfulness, representation geometry, and transformer attention-routing analysis to inspect which regions, latencies, and cross-region pathways drive decoder decisions.
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+**In the lab**
+
+- Experimental neurosurgery, peripheral nerve stimulation, and intracranial electrophysiology
+- Signal processing, preprocessing pipelines, and bad-channel reconstruction
+- Neural decoding, cross-subject generalisation, and interpretability (CNNs, transformers, and pretrained EEG models)
+- Computational modelling of peripheral nerve stimulation
+
+</td>
+<td width="50%" valign="top">
+
+**Outside the lab**
+
+- Building software around my own hobbies, from small practical utilities to bigger weekend projects
+- Tinkering with computer vision and representation learning (most recently visual search and embedding maps for Japanese Pokémon cards in [CardScope](https://github.com/nicaja/CardScope))
+- Interactive visualisations and clean ways to explore high-dimensional data
+
+</td>
+</tr>
 </table>
 
-### Selected Public Work
+### Public repositories
 
-| Project | Domain | Summary |
-| :--- | :--- | :--- |
-| [**IASP-2026-Graded-Nociceptive-Stimulation**](https://github.com/nicaja/IASP-2026-Graded-Nociceptive-Stimulation) | Electrophysiology | Multiregion S1, PFC, and ACC responses to graded stimulation, with analysis code and interactive figures. |
-| [**RANSAC-Intracranial-Recordings**](https://github.com/nicaja/RANSAC-Intracranial-Recordings) | Signal QC *(EMBC 2025)* | Bad-channel detection and signal reconstruction in epidural and intracortical arrays. |
-| [**Tonic-and-Burst-Stimulation**](https://github.com/nicaja/Tonic-and-Burst-Stimulation) | Fibre Modelling *(EMBC 2025)* | Computational nerve-fibre study comparing neural responses to tonic and burst stimulation. |
-| [**CardScope**](https://github.com/nicaja/CardScope) | Computer Vision *(Side Project)* | DINOv3 image retrieval, recognition, and interactive embedding map for Japanese Pokémon cards. |
+- **[IASP-2026-Graded-Nociceptive-Stimulation](https://github.com/nicaja/IASP-2026-Graded-Nociceptive-Stimulation)**, interactive figures and code for my IASP 2026 poster on graded nociceptive stimulation.
+- **[RANSAC-Intracranial-Recordings](https://github.com/nicaja/RANSAC-Intracranial-Recordings)**, bad-channel detection and reconstruction for intracranial electrophysiology (IEEE EMBC 2025).
+- **[Tonic-and-Burst-Stimulation](https://github.com/nicaja/Tonic-and-Burst-Stimulation)**, computational nerve-fibre modelling of tonic and burst electrical stimulation from my stay at Duke (IEEE EMBC 2025).
+- **[CardScope](https://github.com/nicaja/CardScope)**, DINOv3 image retrieval, recognition, and interactive embedding map for Japanese Pokémon cards.
+
+<br />
 
 <p align="center">
-  <br>
   <a href="https://atchuthan.com/">Website</a> &nbsp;·&nbsp;
   <a href="https://orcid.org/0009-0008-3474-6210">ORCID</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/nickolaj-ajay-atchuthan/">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/nickolaj-ajay-atchuthan">LinkedIn</a>
 </p>
